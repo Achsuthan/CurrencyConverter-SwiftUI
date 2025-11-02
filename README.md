@@ -2,6 +2,16 @@
 
 A SwiftUI-based iOS currency converter app that supports 150+ world currencies with real-time exchange rates.
 
+## Screenshots
+
+| Main Converter | With Keyboard | Currency List |
+|:---:|:---:|:---:|
+![Converter](screenshots/converter.png) | ![Keyboard](screenshots/keyboard.png) | ![Currency List](screenshots/currency_list.png) |
+
+Search Results | Menu Options |
+:---:|:---:|
+![Search](screenshots/search.png) | ![Menu](screenshots/menu.png) |
+
 ## Features
 
 - **Live Currency Conversion**: Convert between 150+ currencies with real-time exchange rates
